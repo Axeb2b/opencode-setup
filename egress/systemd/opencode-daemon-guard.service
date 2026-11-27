@@ -1,0 +1,8 @@
+[Unit]
+Description=Hook: keep the shared opencode daemon proxied
+
+[Service]
+Type=oneshot
+Environment=HOME=/root
+ExecStart=/root/opencode-daemon-guard.sh
+TimeoutStartSec=60

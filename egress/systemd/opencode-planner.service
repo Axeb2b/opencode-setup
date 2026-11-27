@@ -1,0 +1,10 @@
+[Unit]
+Description=Constant planner tick (free model)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+Environment=HOME=/root
+ExecStart=/root/opencode-planner.sh
+TimeoutStartSec=360

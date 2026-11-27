@@ -6,190 +6,336 @@
     "explorer": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "fixer": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "orchestrator": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "designer": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "observer": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "oracle": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "writer": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "tester": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "reviewer": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "caveman": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "learner": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "rea": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "toolsmith": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "craft": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "wsng-gate": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "wsng-learner": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "wsng-task": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "using-agent-skills": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     },
     "using-agent-skills-sub": {
       "chain": [
         {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
           "model": "opencode/deepseek-v4.1-flash-free"
         },
         {
-          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
+        }
+      ]
+    },
+    "planner": {
+      "chain": [
+        {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
+        }
+      ]
+    },
+    "judge": {
+      "chain": [
+        {
+          "model": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "model": "opencode/flint-40b-free"
+        },
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         }
       ]
     }

@@ -1,0 +1,11 @@
+[Unit]
+Description=Guard the opencode daemon proxy every 2 minutes
+
+[Timer]
+OnCalendar=*:0/2
+AccuracySec=15s
+Persistent=true
+Unit=opencode-daemon-guard.service
+
+[Install]
+WantedBy=timers.target

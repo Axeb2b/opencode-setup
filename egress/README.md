@@ -93,3 +93,12 @@ rm -f /etc/systemd/system/opencode.service.d/proxy.conf /etc/systemd/system/open
   the plain-HTTP bridge in front of the SOCKS tunnel.
 - The bridge binds `127.0.0.1` only; no secrets are stored in this repo.
 - Free-tier terms can change; the fallback chain keeps things running.
+
+## Constant planner + hooks
+- `agents/planner.md` (primary, free model) + `opencode-planner.timer` (every 15 min) -> an autonomous tick that
+  rewrites `/root/opencode-plan.md` and appends `/root/opencode-plan.log`. Continuous: one stable archived session.
+- `agents/judge.md` + `/judge` command -> verdict/confidence/counter-argument/smallest-change, read-only.
+- `bin/opencode-daemon-guard.sh` + `opencode-daemon-guard.timer` (every 2 min) -> HOOK: if the shared daemon ever
+  respawns without the proxy env, it restarts it proxied (tunnel/bridge/watch units stay authoritative).
+- `bin/egress-watch.sh` (already installed) -> HOOK: on a free-model refusal it walks the free model list and only
+  then rotates exits, logging everything to `/root/egress-watch.log`.
