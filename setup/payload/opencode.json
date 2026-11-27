@@ -11,7 +11,7 @@
     {
       "package": "@melivo/opencode-model-fallback",
       "options": {
-        "configPath": "__CONFIG_DIR__/model-fallback.v2.json"
+        "configPath": "/root/.config/opencode/model-fallback.v2.json"
       }
     }
   ],
@@ -106,5 +106,65 @@
   "small_model": "opencode/deepseek-v4.1-flash-free",
   "tools": {},
   "lsp": true,
-  "providers": {}
+  "providers": {
+    "nvidia": {
+      "models": {
+        "google/gemma-3-4b-it": {},
+        "google/gemma-3-12b-it": {},
+        "nvidia/cosmos-reason2-8b": {},
+        "moonshotai/kimi-k3.1-pro": {
+          "name": "Kimi K3.1 Pro",
+          "capabilities": {
+            "tools": true,
+            "reasoning": {
+              "supported": true
+            }
+          },
+          "limit": {
+            "context": 262144,
+            "output": 262144
+          }
+        },
+        "mistralai/mistral-large-4-1t-a52b": {
+          "name": "Mistral Large 4 1T A52B",
+          "capabilities": {
+            "tools": true,
+            "reasoning": {
+              "supported": true
+            }
+          },
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          }
+        },
+        "nvidia/nemotron-3.5-bolt-e4b": {
+          "name": "Nemotron 3.5 Bolt E4B",
+          "capabilities": {
+            "tools": true
+          },
+          "limit": {
+            "context": 65536,
+            "output": 16384
+          }
+        },
+        "black-forest-labs/flux_2-klein-4b": {
+          "name": "FLUX.2 Klein 4B",
+          "type": "image",
+          "package": "@opencode/ai/providers/openai-compatible/images",
+          "settings": {
+            "baseURL": "http://127.0.0.1:47899/v1"
+          }
+        },
+        "black-forest-labs/flux-3-image-klein": {
+          "name": "FLUX.3 Image Klein",
+          "type": "image",
+          "package": "@opencode/ai/providers/openai-compatible/images",
+          "settings": {
+            "baseURL": "http://127.0.0.1:47899/v1"
+          }
+        }
+      }
+    }
+  }
 }

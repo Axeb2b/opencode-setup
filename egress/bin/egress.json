@@ -1,0 +1,1 @@
+{"active": 0, "exits": [{"name": "vps-tunnel", "kind": "socks5", "host": "127.0.0.1", "port": 1080}, {"name": "direct", "kind": "direct"}]}

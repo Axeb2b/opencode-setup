@@ -1,0 +1,170 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "orchestrator",
+  "plugins": [
+    "@dietrichgebert/ponytail",
+    "@tser239/openslimedit",
+    "opencode-snip@latest",
+    "@tarquinen/opencode-dcp",
+    "oh-my-opencode-slim@3.0.8",
+    "@oktis-works/opencode-ssh@2.1.4",
+    {
+      "package": "@melivo/opencode-model-fallback",
+      "options": {
+        "configPath": "/root/.config/opencode/model-fallback.v2.json"
+      }
+    }
+  ],
+  "permissions": [
+    {
+      "action": "shell",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git diff *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git log *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git show *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git tag *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git rev-parse *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git push *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "rm *",
+      "effect": "allow"
+    },
+    {
+      "action": "read",
+      "resource": "*.env",
+      "effect": "allow"
+    },
+    {
+      "action": "read",
+      "resource": "*.env.*",
+      "effect": "allow"
+    },
+    {
+      "action": "skill",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "subagent",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "external_directory",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ],
+  "mcp": {
+    "servers": {}
+  },
+  "tool_output": {
+    "max_lines": 200,
+    "max_bytes": 16384
+  },
+  "compaction": {
+    "auto": true,
+    "prune": true
+  },
+  "small_model": "opencode/deepseek-v4.1-flash-free",
+  "tools": {},
+  "lsp": true,
+  "providers": {
+    "nvidia": {
+      "models": {
+        "google/gemma-3-4b-it": {},
+        "google/gemma-3-12b-it": {},
+        "nvidia/cosmos-reason2-8b": {},
+        "moonshotai/kimi-k3.1-pro": {
+          "name": "Kimi K3.1 Pro",
+          "capabilities": {
+            "tools": true,
+            "reasoning": {
+              "supported": true
+            }
+          },
+          "limit": {
+            "context": 262144,
+            "output": 262144
+          }
+        },
+        "mistralai/mistral-large-4-1t-a52b": {
+          "name": "Mistral Large 4 1T A52B",
+          "capabilities": {
+            "tools": true,
+            "reasoning": {
+              "supported": true
+            }
+          },
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          }
+        },
+        "nvidia/nemotron-3.5-bolt-e4b": {
+          "name": "Nemotron 3.5 Bolt E4B",
+          "capabilities": {
+            "tools": true
+          },
+          "limit": {
+            "context": 65536,
+            "output": 16384
+          }
+        },
+        "black-forest-labs/flux_2-klein-4b": {
+          "name": "FLUX.2 Klein 4B",
+          "type": "image",
+          "package": "@opencode/ai/providers/openai-compatible/images",
+          "settings": {
+            "baseURL": "http://127.0.0.1:47899/v1"
+          }
+        },
+        "black-forest-labs/flux-3-image-klein": {
+          "name": "FLUX.3 Image Klein",
+          "type": "image",
+          "package": "@opencode/ai/providers/openai-compatible/images",
+          "settings": {
+            "baseURL": "http://127.0.0.1:47899/v1"
+          }
+        }
+      }
+    }
+  }
+}

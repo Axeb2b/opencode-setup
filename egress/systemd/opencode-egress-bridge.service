@@ -1,0 +1,10 @@
+[Unit]
+Description=Local HTTP proxy chaining opencode model egress through the SOCKS5 tunnel (free-model egress IP)
+After=network-online.target
+Wants=network-online.target
+[Service]
+ExecStart=/usr/bin/python3 /root/proxy-bridge.py
+Restart=always
+RestartSec=2
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,197 @@
+{
+  "version": 2,
+  "cooldownMs": 300000,
+  "maxCycles": 1,
+  "agents": {
+    "explorer": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "fixer": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "orchestrator": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "designer": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "observer": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "oracle": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "writer": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "tester": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "reviewer": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "caveman": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "learner": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "rea": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "toolsmith": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "craft": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "wsng-gate": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "wsng-learner": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "wsng-task": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "using-agent-skills": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    },
+    "using-agent-skills-sub": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "nvidia/minimaxai/minimax-m3.1-flash"
+        }
+      ]
+    }
+  }
+}

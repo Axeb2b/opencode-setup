@@ -1,0 +1,10 @@
+[Unit]
+Description=SOCKS5 egress tunnel for the opencode free-model egress IP
+After=network-online.target
+Wants=network-online.target
+[Service]
+ExecStart=/usr/bin/ssh -N -D 127.0.0.1:1080 -i /root/.ssh/id_ed25519_wsng_admin -o BatchMode=yes -o ServerAliveInterval=30 -o ServerAliveCountMax=3 -o ExitOnForwardFailure=yes root@216.107.138.49
+Restart=always
+RestartSec=5
+[Install]
+WantedBy=multi-user.target

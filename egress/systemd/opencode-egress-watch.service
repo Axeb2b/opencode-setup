@@ -1,0 +1,5 @@
+[Unit]
+Description=Rotate the opencode egress exit when the free model reports the usage cap
+[Service]
+Type=oneshot
+ExecStart=/root/egress-watch.sh

@@ -119,3 +119,22 @@ opencode
 
 If a plugin fails to load, restart OpenCode once so npm finishes installing,
 then check `~/.local/share/opencode/log/`.
+
+## Free models on a VPS (`egress/`)
+
+opencode's free models are capped **per egress IP**, so on a VPS they answer
+`Error: Free usage limit reached...`. `egress/` installs the fix used by
+`opencode-unlimited-vps`: an SSH SOCKS tunnel as the exit, a local HTTP-CONNECT
+bridge (`127.0.0.1:8898`) that opencode can use (`bun` rejects `socks5://` URLs),
+exit rotation, and a 2-minute guard that rotates the egress when the cap hits.
+It also switches the models to free-first with the paid nvidia model as fallback.
+
+```bash
+EXIT_HOST=root@203.0.113.10 EXIT_KEY=/root/.ssh/id_ed25519_wsng_admin \
+  sudo -E bash egress/install.sh --apply-models
+setsid nohup bash /root/daemon-reproxied.sh &     # make the live daemon proxied; expect RESULT=PROXIED
+```
+
+The `setup/payload/*.json` here are refreshed from that machine (free-first
+fallback chains), so a fresh install already prefers the free model. See
+`egress/README.md`; upstream: `Axeb2b/opencode-unlimited-vps`.
