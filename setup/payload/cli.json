@@ -1,0 +1,28 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "animations": true,
+  "cursor": {
+    "blinking": false
+  },
+  "session": {
+    "permissions": "autoaccept",
+    "sidebar": "hide",
+    "scrollbar": false
+  },
+  "tabs": {
+    "mode": "on",
+    "scope": "cwd",
+    "layout": "vertical",
+    "indicators": "numbers"
+  },
+  "debug": {
+    "devtools": false,
+    "timing": false,
+    "turn_tokens": false
+  },
+  "plugins": [],
+  "experimental": {
+    "new-designs": true,
+    "client-mcp": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Opencode-DCP/opencode-dynamic-context-pruning/master/dcp.schema.json",
+  "enabled": true,
+  "commands": {
+    "enabled": true
+  },
+  "manualMode": {
+    "enabled": false
+  },
+  "strategies": {
+    "deduplication": {
+      "enabled": true
+    },
+    "purgeErrors": {
+      "enabled": true
+    }
+  }
+}

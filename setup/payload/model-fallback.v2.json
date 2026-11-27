@@ -1,0 +1,67 @@
+{
+  "version": 2,
+  "cooldownMs": 300000,
+  "maxCycles": 1,
+  "agents": {
+    "explorer": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "deepseek/deepseek-flash"
+        }
+      ]
+    },
+    "fixer": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "deepseek/deepseek-flash"
+        }
+      ]
+    },
+    "orchestrator": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "deepseek/deepseek-flash"
+        }
+      ]
+    },
+    "designer": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "deepseek/deepseek-flash"
+        }
+      ]
+    },
+    "observer": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "deepseek/deepseek-flash"
+        }
+      ]
+    },
+    "oracle": {
+      "chain": [
+        {
+          "model": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "model": "deepseek/deepseek-flash"
+        }
+      ]
+    }
+  }
+}
